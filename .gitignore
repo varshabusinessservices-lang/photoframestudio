@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.corepack/
+.npm-cache/
+.appdata/
+.localappdata/
+
+# Build outputs
+dist/
+.next/
+out/
+coverage/
+.turbo/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Prisma
+packages/persistence/prisma/dev.db
+
+# Docker
+infra/docker/mysql/data/

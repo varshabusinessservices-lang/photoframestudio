@@ -1,0 +1,9 @@
+{
+  "name": "Hyperlocal Personalized Commerce Admin",
+  "short_name": "HPC Admin",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#15171c"
+}
+

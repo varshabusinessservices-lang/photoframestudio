@@ -1,0 +1,31 @@
+{
+  "extends": "./tsconfig.base.json",
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/types"
+    },
+    {
+      "path": "./packages/config"
+    },
+    {
+      "path": "./packages/ui"
+    },
+    {
+      "path": "./packages/persistence"
+    },
+    {
+      "path": "./apps/api"
+    },
+    {
+      "path": "./apps/worker"
+    },
+    {
+      "path": "./apps/customer-web"
+    },
+    {
+      "path": "./apps/admin-web"
+    }
+  ]
+}
+

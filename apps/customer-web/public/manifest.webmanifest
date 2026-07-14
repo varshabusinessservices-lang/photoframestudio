@@ -1,0 +1,9 @@
+{
+  "name": "Hyperlocal Personalized Commerce",
+  "short_name": "HPC",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#16181d"
+}
+

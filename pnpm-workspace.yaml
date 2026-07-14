@@ -1,0 +1,35 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+catalog:
+  "@commitlint/cli": latest
+  "@commitlint/config-conventional": latest
+  "@eslint/js": latest
+  "@nestjs/cli": latest
+  "@nestjs/common": latest
+  "@nestjs/config": latest
+  "@nestjs/core": latest
+  "@nestjs/platform-express": latest
+  "@prisma/client": latest
+  "@types/node": latest
+  "@types/react": latest
+  "@types/react-dom": latest
+  eslint: latest
+  eslint-config-next: latest
+  eslint-config-prettier: latest
+  husky: latest
+  lint-staged: latest
+  next: latest
+  prettier: latest
+  prisma: latest
+  react: latest
+  react-dom: latest
+  reflect-metadata: latest
+  rxjs: latest
+  tsx: latest
+  turbo: latest
+  typescript: latest
+  typescript-eslint: latest
+  zod: latest
+
